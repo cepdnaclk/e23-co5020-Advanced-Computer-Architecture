@@ -1,0 +1,64 @@
+1. Program counter
+[ ] Reset to starting address
+[ ] Increment PC by 4
+[ ] Hold PC during stall
+[ ] Select branch and jump targets
+
+2. Instruction memory
+[ ] Fetch correct 32-bit instruction
+[ ] Correct byte address mapping
+
+3. Register file
+[ ] Write and read all writable registers
+[ ] Simultaneous two-register reads
+[ ] Prevent writing to x0
+[ ] Same-cycle read and write behavior
+
+4. ALU
+[ ] Addition and subtraction
+[ ] Logical operations
+[ ] Logical and arithmetic shifts
+[ ] Signed and unsigned comparisons
+[ ] Overflow wraparound and boundary values
+
+5. Immediate generator
+[ ] I, S, B, U and J immediate extraction
+[ ] Negative immediate sign extension
+[ ] Minimum and maximum immediates
+
+6. Control unit
+[ ] Decode every supported instruction
+[ ] Correct control signals
+[ ] Reject unsupported encodings without side effects
+
+7. Data memory
+[ ] Word, byte and halfword access
+[ ] Signed and unsigned loads
+[ ] Byte write masks
+[ ] Correct little-endian addressing
+
+8. Pipeline registers
+[ ] Clock-edge updates
+[ ] Reset and valid bits
+[ ] Stall operation
+[ ] Flush operation
+
+9. Forwarding unit
+[ ] EX/MEM forwarding
+[ ] MEM/WB forwarding
+[ ] Both operands forwarded
+[ ] Newest result priority
+[ ] Exclude x0 and invalid instructions
+
+10. Hazard detection unit
+[ ] Load-use dependency
+[ ] Freeze PC and IF/ID
+[ ] Insert bubble into ID/EX
+[ ] Avoid false stalls
+
+11. Branch and jump unit
+[ ] All six branch conditions
+[ ] Taken and not-taken branches
+[ ] Positive and negative offsets
+[ ] JAL and JALR targets and link values
+[ ] Prevent wrong-path register and memory writes
